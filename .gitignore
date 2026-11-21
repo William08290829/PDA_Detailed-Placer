@@ -1,0 +1,28 @@
+# ===== Build artifacts =====
+*.o
+*.d
+bin/
+
+# ===== Large data =====
+# public4.def (~135 MB) exceeds GitHub's 100 MB per-file limit, so it is not tracked.
+# Get the test case from the course package; regenerate the output with ./bin/hw3.
+testcase/public4.def
+output/public4.def
+output_submitted_backup/
+
+# ===== Logs / personal notes =====
+*.log
+src/note.txt
+
+# ===== Documents =====
+# Third-party paper (copyrighted)
+paper/
+# Personal report (contains student ID)
+CS6135_HW3_*_report.pdf
+
+# ===== Editor / OS =====
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

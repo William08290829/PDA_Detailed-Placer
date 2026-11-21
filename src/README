@@ -1,0 +1,35 @@
+CS6135 VLSI Physical Design Automation – Homework 3: Detailed Placement
+====================================
+
+How to Compile
+-----
+```
+cd src
+make            # An executable file "hw3" will be generated in "HW3/bin".
+make DEBUG=1    # Debug build (-O0 -g, with AddressSanitizer / UBSan).
+make clean      # If you want to remove it.
+```
+
+How to Run
+---
+Executable takes 2 input testcase files (lef and def) and an output path (def).
+An optional time limit (in seconds, default 300) can be given with `-t`.
+
+- Usage:
+  ```
+  ./hw3 [-t <time limit sec>] <input lef file> <input def file> <output def file>
+  ```
+- Example:
+  ```
+  ./hw3 ./testcase/public1.lef ./testcase/public1.def ./output/public1.def
+  ./hw3 -t 70 ./testcase/public4.lef ./testcase/public4.def ./output/public4.def
+  ```
+
+
+Utilities
+---------
+
+- `verifier/verify`: TA-provided checker. Example:
+  ```
+  ./verify ../testcase/public1.lef ../testcase/public1.def ../output/public1.def
+  ```
